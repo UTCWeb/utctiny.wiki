@@ -1,4 +1,4 @@
-Manual Deployment:
+## Manual Deployment:
 
 - Cut a [new release](https://github.com/UTCWeb/utctiny/releases)
 - Open Virtualmin Terminal in the VM, or log in to a virtualmin server and sudo su username, cd ~
